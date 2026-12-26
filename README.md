@@ -1,5 +1,7 @@
 # Audio-Reactive DMX Lights
 
+**Version 3 (Raspberry Pi 4, no ESP32):** [setup and operating guide] (v3_pi/README.md)
+
 **Version 2.0: GUI Music Light Controller**
 
 Turn any song into a DMX light show. Each song is analysed once, its light curve is saved, and a desktop GUI plays the song while streaming matching colour and brightness values to an **ESP32 (ESP-WROOM-32)**. The ESP32 converts them to DMX512 through a **TTL-to-RS-485 module** and drives the LED lights.
